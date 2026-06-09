@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+   <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Index - Mentor Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Mentor
+  * Template URL: https://bootstrapmade.com/mentor-free-education-bootstrap-theme/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body>
+    <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.png" alt=""> -->
+        <h1 class="sitename">Lesson</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Главное</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="courses.html">Курсы</a></li>
+          <li><a href="trainers.html">Преподаватели</a></li>
+          <li><a href="events.html">Мероприятия</a></li>
+          <li><a href="pricing.html">Цены</a></li>
+          <li class="dropdown"><a href="#"><span>Видеоуроки</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="lesson1.html" >Занятие 1</a></li>
+              <li class="dropdown"><a href="#"><span>Тесты</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="quiz1.html" >Тест 1</a</li>
+                  <li><a href="#">Тест 2</a></li>
+                  <li><a href="#">Тест 3</a></li>
+                  <li><a href="#">Тест 4</a></li>
+                  <li><a href="#">Тест 5</a></li>
+                </ul>
+              </li>
+              <li><a href="lesson2.html" >Занятие 2</a></li>
+              <li><a href="lesson3.html" >Занятие 3</a></li>
+              <li><a href="lesson4.html" >Занятие 4</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Контакты</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+      <div class="auth-buttons">
+        <a class="btn-getstarted" href="login.html">Войти</a>
+        <a class="btn-logout" href="#" style="display: none;">Выйти</a>
+      </div>
+
+    </div>
+  </header>
+  <title>Тест по Веб-разработке</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f2f2;
+      padding: 30px;
+    }
+    .quiz-container {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    .question h3 {
+      margin-bottom: 5px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #result {
+      margin-top: 25px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h2>Итоговый тест по веб-разработке (15 вопросов)</h2>
+
+    <!-- ВОПРОСЫ -->
+    <div class="question">
+      <h3>1. Какой тег используется для самого большого заголовка?</h3>
+      <label><input type="radio" name="q1" value="a"> &lt;h1&gt;</label><br>
+      <label><input type="radio" name="q1" value="b"> &lt;h6&gt;</label><br>
+      <label><input type="radio" name="q1" value="c"> &lt;head&gt;</label>
+    </div>
+
+    <div class="question">
+      <h3>2. Какой тег используется для вставки изображения?</h3>
+      <label><input type="radio" name="q2" value="a"> &lt;image&gt;</label><br>
+      <label><input type="radio" name="q2" value="b"> &lt;img&gt;</label><br>
+      <label><input type="radio" name="q2" value="c"> &lt;src&gt;</label>
+    </div>
+
+    <div class="question">
+      <h3>3. Как задать цвет фона в CSS?</h3>
+      <label><input type="radio" name="q3" value="a"> text-color</label><br>
+      <label><input type="radio" name="q3" value="b"> color</label><br>
+      <label><input type="radio" name="q3" value="c"> background-color</label>
+    </div>
+
+    <div class="question">
+      <h3>4. Какой тег используется для создания ссылки?</h3>
+      <label><input type="radio" name="q4" value="a"> &lt;a&gt;</label><br>
+      <label><input type="radio" name="q4" value="b"> &lt;link&gt;</label><br>
+      <label><input type="radio" name="q4" value="c"> &lt;href&gt;</label>
+    </div>
+
+    <div class="question">
+      <h3>5. Как задать отступ внутри элемента?</h3>
+      <label><input type="radio" name="q5" value="a"> margin</label><br>
+      <label><input type="radio" name="q5" value="b"> padding</label><br>
+      <label><input type="radio" name="q5" value="c"> border</label>
+    </div>
+
+    <div class="question">
+      <h3>6. Что делает тег &lt;br&gt;?</h3>
+      <label><input type="radio" name="q6" value="a"> Делает жирным</label><br>
+      <label><input type="radio" name="q6" value="b"> Переход на новую строку</label><br>
+      <label><input type="radio" name="q6" value="c"> Добавляет таблицу</label>
+    </div>
+
+    <div class="question">
+      <h3>7. Какой селектор выбирает все элементы с классом "box"?</h3>
+      <label><input type="radio" name="q7" value="a"> #box</label><br>
+      <label><input type="radio" name="q7" value="b"> .box</label><br>
+      <label><input type="radio" name="q7" value="c"> box</label>
+    </div>
+
+    <div class="question">
+      <h3>8. Как подключить внешний CSS файл?</h3>
+      <label><input type="radio" name="q8" value="a"> &lt;style src="style.css"&gt;</label><br>
+      <label><input type="radio" name="q8" value="b"> &lt;link rel="stylesheet" href="style.css"&gt;</label><br>
+      <label><input type="radio" name="q8" value="c"> &lt;css src="style.css"&gt;</label>
+    </div>
+
+    <div class="question">
+      <h3>9. Какой язык используется для программирования в браузере?</h3>
+      <label><input type="radio" name="q9" value="a"> PHP</label><br>
+      <label><input type="radio" name="q9" value="b"> JavaScript</label><br>
+      <label><input type="radio" name="q9" value="c"> MySQL</label>
+    </div>
+
+    <div class="question">
+      <h3>10. Как задать жирный текст?</h3>
+      <label><input type="radio" name="q10" value="a"> &lt;b&gt;</label><br>
+      <label><input type="radio" name="q10" value="b"> &lt;strong&gt;</label><br>
+      <label><input type="radio" name="q10" value="c"> Оба варианта</label>
+    </div>
+
+    <div class="question">
+      <h3>11. Как задать комментарий в HTML?</h3>
+      <label><input type="radio" name="q11" value="a"> // Комментарий</label><br>
+      <label><input type="radio" name="q11" value="b"> /* Комментарий */</label><br>
+      <label><input type="radio" name="q11" value="c"> &lt;!-- Комментарий --&gt;</label>
+    </div>
+
+    <div class="question">
+      <h3>12. Как объявить переменную в JavaScript?</h3>
+      <label><input type="radio" name="q12" value="a"> let</label><br>
+      <label><input type="radio" name="q12" value="b"> var</label><br>
+      <label><input type="radio" name="q12" value="c"> Все варианты</label>
+    </div>
+
+    <div class="question">
+      <h3>13. Что выведет: console.log(2 + "2")?</h3>
+      <label><input type="radio" name="q13" value="a"> 4</label><br>
+      <label><input type="radio" name="q13" value="b"> 22</label><br>
+      <label><input type="radio" name="q13" value="c"> Ошибка</label>
+    </div>
+
+    <div class="question">
+      <h3>14. Какой тег создаёт список с точками?</h3>
+      <label><input type="radio" name="q14" value="a"> &lt;ol&gt;</label><br>
+      <label><input type="radio" name="q14" value="b"> &lt;ul&gt;</label><br>
+      <label><input type="radio" name="q14" value="c"> &lt;li&gt;</label>
+    </div>
+
+    <div class="question">
+      <h3>15. Какой атрибут указывает адрес ссылки?</h3>
+      <label><input type="radio" name="q15" value="a"> src</label><br>
+      <label><input type="radio" name="q15" value="b"> href</label><br>
+      <label><input type="radio" name="q15" value="c"> link</label>
+    </div>
+
+    <button onclick="checkAnswers()">Проверить ответы</button>
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function checkAnswers() {
+      const correct = {
+        q1: "a", q2: "b", q3: "c", q4: "a", q5: "b",
+        q6: "b", q7: "b", q8: "b", q9: "b", q10: "c",
+        q11: "c", q12: "c", q13: "b", q14: "b", q15: "b"
+      };
+      let score = 0;
+      for (let i = 1; i <= 15; i++) {
+        const ans = document.querySelector(`input[name="q${i}"]:checked`);
+        if (ans && ans.value === correct[`q${i}`]) score++;
+      }
+      document.getElementById("result").textContent = `Вы набрали ${score} из 15`;
+    }
+  </script>
+</body>
+</html>
